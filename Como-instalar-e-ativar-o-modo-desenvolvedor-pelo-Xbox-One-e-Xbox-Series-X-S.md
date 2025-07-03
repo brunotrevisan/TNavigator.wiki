@@ -11,7 +11,7 @@ https://developer.microsoft.com/pt-br/microsoft-store/register
 
 Após entrar no link acima indicado, escolher a opção PESSOA FÍSICA.
 
- [[dc0101]https://imgur.com/6J3z1hj|alt=octocat]]
+![dc0101](https://i.imgur.com/6J3z1hj.jpeg)
 
 Logo em seguida, após ter marcado a opção pessoa física no site, vá ao link localizado no final da página acima:
 
